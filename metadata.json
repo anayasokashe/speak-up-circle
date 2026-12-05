@@ -1,0 +1,8 @@
+{
+  "name": "Speak Up Circle",
+  "description": "A clean white-and-blue community platform for sharing posts, real-time chat, discovering members, and staying connected.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
